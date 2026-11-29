@@ -11,10 +11,10 @@ on:
       environment:
         description: 'Select environment to build'
         required: true
-        default: 'lilygo-t-embed-cc1101'
+        default: 'esp32-s3-supermini-4mb-lite'
         type: choice
         options:
-          - "arduino-nesso-n1"
+          - "esp32-s3-supermini-4mb-lite"
           - "Awok-Mini"
           - "Awok-Touch"
           - "CYD-2432S028"
